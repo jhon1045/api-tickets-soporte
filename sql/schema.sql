@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS soporte_tickets CHARACTER SET utf8mb4;
+USE soporte_tickets;
+
+CREATE TABLE IF NOT EXISTS tickets (
+    id BIGINT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(120) NOT NULL,
+    description VARCHAR(2000) NOT NULL,
+    status ENUM('OPEN', 'IN_PROGRESS', 'CLOSED') NOT NULL,
+    priority ENUM('LOW', 'MEDIUM', 'HIGH') NOT NULL
+);
